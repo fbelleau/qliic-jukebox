@@ -25,11 +25,7 @@ to jouerMelodie m {
   if (m == 3) {'play ringtone' melodie3}
 }
 
-script 701 61 {
-to choisirMode {}
-}
-
-script 50 94 {
+script 50 50 {
 whenStarted
 comment 'QliiC Lab :: Juke-Box de Noel
 
@@ -56,8 +52,12 @@ forever {
 }
 }
 
-script 709 452 {
+script 838 271 {
 to jouerMelodie {}
+}
+
+script 590 625 {
+to choisirMode {}
 }
 
 
