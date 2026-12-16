@@ -661,18 +661,22 @@ export function StudioPage({
         </div>
       </section>
 
-      {/* 4. Visual MicroBlocks Workspace */}
-      <MicroBlocksVisual
-        pins={pins}
-        delayMs={delayMs}
-        activeMode={activeMode}
-        isPlaying={isPlaying && !isPaused}
-        isButtonPressed={isButtonPressed}
-        t={t}
-      />
-
-      {/* 5. .ubp Syntax-Highlighted Code Panel + 3-Step Import Guide */}
-      <UbpCodePanel ubpCode={ubpCode} lang={lang} t={t} />
+      {/* 4 & 5. Side-by-side: Visual MicroBlocks (left) + .ubp Code Panel (right) */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div className="lg:col-span-6 flex flex-col">
+          <MicroBlocksVisual
+            pins={pins}
+            delayMs={delayMs}
+            activeMode={activeMode}
+            isPlaying={isPlaying && !isPaused}
+            isButtonPressed={isButtonPressed}
+            t={t}
+          />
+        </div>
+        <div className="lg:col-span-6 flex flex-col">
+          <UbpCodePanel ubpCode={ubpCode} lang={lang} t={t} />
+        </div>
+      </div>
     </div>
   );
 }

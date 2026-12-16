@@ -198,8 +198,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   fr: {
     brandTitle: 'QliiC Lab :: Juke-Box de Noël',
     nav: {
-      studio: 'Studio & Simulateur',
-      wiring: 'Montage & Câblage',
+      studio: 'Simulateur',
+      wiring: 'Montage',
       guide: 'Guide pédagogique',
     },
     actions: {
@@ -461,8 +461,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   en: {
     brandTitle: 'QliiC Lab :: Christmas Jukebox',
     nav: {
-      studio: 'Studio & Simulator',
-      wiring: 'Wiring & Assembly',
+      studio: 'Simulator',
+      wiring: 'Wiring',
       guide: 'Teaching Guide',
     },
     actions: {
@@ -724,8 +724,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   es: {
     brandTitle: 'QliiC Lab :: Juke-Box de Navidad',
     nav: {
-      studio: 'Estudio y Simulador',
-      wiring: 'Montaje y Cableado',
+      studio: 'Simulador',
+      wiring: 'Montaje',
       guide: 'Guía Pedagógica',
     },
     actions: {
@@ -987,8 +987,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   pt: {
     brandTitle: 'QliiC Lab :: Jukebox de Natal',
     nav: {
-      studio: 'Estúdio e Simulador',
-      wiring: 'Montagem e Ligações',
+      studio: 'Simulador',
+      wiring: 'Montagem',
       guide: 'Guia Pedagógico',
     },
     actions: {
@@ -1250,8 +1250,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   de: {
     brandTitle: 'QliiC Lab :: Weihnachts-Jukebox',
     nav: {
-      studio: 'Studio & Simulator',
-      wiring: 'Aufbau & Verkabelung',
+      studio: 'Simulator',
+      wiring: 'Aufbau',
       guide: 'Lehrleitfaden',
     },
     actions: {
@@ -1513,8 +1513,8 @@ export const TRANSLATIONS: Record<Lang, TranslationPack> = {
   ar: {
     brandTitle: 'QliiC Lab :: صندوق موسيقى العيد',
     nav: {
-      studio: 'الاستوديو والمحاكي',
-      wiring: 'التركيب والتوصيل',
+      studio: 'المحاكي',
+      wiring: 'التركيب',
       guide: 'الدليل التربوي',
     },
     actions: {

@@ -127,8 +127,8 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
   };
 
   return (
-    <section className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6">
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+    <section className="h-full flex flex-col bg-white border border-slate-200 rounded-xl p-5 sm:p-6">
+      <div className="flex flex-col gap-3 pb-4 border-b border-slate-100">
         <div>
           <h2 className="text-lg sm:text-xl font-bold text-slate-900">
             {t.ubp.title}
@@ -140,7 +140,7 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
           <button
             type="button"
             onClick={handleCopy}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap cursor-pointer"
           >
             {copied ? (
               <Check className="w-4 h-4 text-teal-700" aria-hidden="true" />
@@ -153,7 +153,7 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
           <button
             type="button"
             onClick={handleDownload}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-teal-800 bg-teal-50 hover:bg-teal-100 border border-teal-200 rounded-lg transition-colors whitespace-nowrap cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-teal-800 bg-teal-50 hover:bg-teal-100 border border-teal-200 rounded-lg transition-colors whitespace-nowrap cursor-pointer"
           >
             <Download className="w-4 h-4" aria-hidden="true" />
             <span>{t.actions.downloadUbp}</span>
@@ -163,7 +163,7 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
             href={MICROBLOCKS_OPEN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white bg-teal-700 hover:bg-teal-800 rounded-lg transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-teal-700 hover:bg-teal-800 rounded-lg transition-colors whitespace-nowrap"
           >
             <span>{t.actions.openMicroBlocks}</span>
             <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -174,13 +174,13 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
       {/* Syntax-Highlighted .ubp Code Block */}
       <div
         dir="ltr"
-        className="mt-4 bg-[#0F172A] rounded-xl border border-slate-800 overflow-hidden"
+        className="mt-4 flex-1 flex flex-col bg-[#0F172A] rounded-xl border border-slate-800 overflow-hidden"
       >
         <div className="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-slate-800 text-xs font-mono text-slate-400">
           <span>{UBP_FILENAME}</span>
           <span>MicroBlocks UBP · UTF-8</span>
         </div>
-        <pre className="p-4 text-xs sm:text-[13px] leading-6 overflow-x-auto max-h-[380px] overflow-y-auto text-slate-100 font-mono">
+        <pre className="p-4 flex-1 text-xs sm:text-[13px] leading-6 overflow-x-auto max-h-[680px] overflow-y-auto text-slate-100 font-mono">
           <code>
             {lines.map((line, idx) => (
               <div key={idx} className="flex gap-4">
@@ -199,11 +199,11 @@ export function UbpCodePanel({ ubpCode, lang, t }: UbpCodePanelProps) {
         <h3 className="text-sm font-bold text-slate-900 mb-3">
           {t.ubp.importGuideTitle}
         </h3>
-        <ol className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <ol className="grid grid-cols-1 gap-2.5">
           {t.ubp.importSteps.map((step, index) => (
             <li
               key={index}
-              className="flex gap-3 p-3.5 rounded-lg bg-slate-50 border border-slate-200/70"
+              className="flex gap-3 p-3 rounded-lg bg-slate-50 border border-slate-200/70"
             >
               <span className="w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center shrink-0 tabular-nums">
                 {index + 1}

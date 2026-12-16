@@ -91,8 +91,8 @@ export function MicroBlocksVisual({
   const b = t.blocks;
 
   return (
-    <section className="bg-white border border-slate-200 rounded-xl p-5 sm:p-6">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-slate-100">
+    <section className="h-full flex flex-col bg-white border border-slate-200 rounded-xl p-5 sm:p-6">
+      <div className="flex flex-col gap-3 pb-4 border-b border-slate-100">
         <div>
           <h2 className="text-lg sm:text-xl font-bold text-slate-900">{b.title}</h2>
           <p className="text-sm text-slate-600 mt-1">{b.subtitle}</p>
@@ -126,10 +126,10 @@ export function MicroBlocksVisual({
       {/* MicroBlocks Workspace Canvas (LTR for authentic code-block reading clarity) */}
       <div
         dir="ltr"
-        className="mt-5 grid grid-cols-1 xl:grid-cols-12 gap-6 bg-slate-50 border border-slate-200/80 rounded-xl p-4 sm:p-5 overflow-x-auto"
+        className="mt-5 flex-1 flex flex-col gap-6 bg-slate-50 border border-slate-200/80 rounded-xl p-4 sm:p-5 overflow-x-auto"
       >
-        {/* Column 1: Main Script (whenStarted + distinct variable assignments + forever loop) */}
-        <div className="xl:col-span-7 flex flex-col gap-0.5 min-w-[300px]">
+        {/* Main Script (whenStarted + distinct variable assignments + forever loop) */}
+        <div className="flex flex-col gap-0.5">
           {/* Hat Block: when started */}
           <div
             className="inline-flex self-start items-center gap-2 px-4 py-2 rounded-t-2xl rounded-br-lg text-xs font-bold text-white shadow-xs"
@@ -303,8 +303,8 @@ export function MicroBlocksVisual({
           </div>
         </div>
 
-        {/* Column 2: Custom Blocks (Mes blocs in #558BD4) */}
-        <div className="xl:col-span-5 flex flex-col gap-5 min-w-[280px]">
+        {/* Custom Blocks (Mes blocs in #558BD4) */}
+        <div className="flex flex-col gap-5 pt-4 border-t border-slate-200/80">
           {/* Custom Block 1: definir choisirMode v */}
           <div className="flex flex-col gap-0.5">
             <div
