@@ -1,0 +1,6 @@
+{
+  "name": "QliiC Lab :: Juke-Box de Noël",
+  "description": "Application web pédagogique interactive pour programmer un Juke-Box de Noël en MicroBlocks sur ESP32, Raspberry Pi Pico et micro:bit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
